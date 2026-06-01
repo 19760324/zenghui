@@ -14,11 +14,11 @@ url: "https://19760324.github.io"
 baseurl: ""
 
 author: Zeng Hui
-  name: "Zeng Hui（曾晖）"
-  email: "zenghui5@mail.sysu.edu.cn"
-  location: "Guangzhou, China"
-  github: "19760324.github.io"
-  affiliation: "Sun Yat-sen University"
+name: "Zeng Hui"
+email: "zenghui5@mail.sysu.edu.cn"
+location: "Guangzhou, China"
+github: "19760324.github.io"
+affiliation: "Sun Yat-sen University"
 
 social:
   - icon: "fas fa-envelope"
